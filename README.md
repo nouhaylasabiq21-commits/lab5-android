@@ -115,8 +115,9 @@ https://github.com/user-attachments/assets/f3c479d4-6089-47bb-86d4-e6bfbd4c486d
 
 
 ### 🔁 Exemple 2 : Distance
+<img width="568" height="437" alt="image" src="https://github.com/user-attachments/assets/25636e87-8f4f-4213-b541-d4f5d482f415" />
 
-<img width="575" height="442" alt="image" src="https://github.com/user-attachments/assets/15826bc0-c681-40d4-a08a-963bba1d6b81
+
 ---
 
 ## 👨‍💻 Auteur
